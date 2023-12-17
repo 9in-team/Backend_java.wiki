@@ -1,1 +1,7 @@
-Welcome to the Backend_java wiki!
+# 📂 9in-team WIKI
+
+01. 개발자 메뉴얼
+
+- 프로젝트 시작
+  - 멀티 모듈 시작 하기
+
